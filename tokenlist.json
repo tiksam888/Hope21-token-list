@@ -1,0 +1,15 @@
+{
+  "name": "Hope21 Token List",
+  "timestamp": "2026-04-20T00:00:00+00:00",
+  "version": { "major": 1, "minor": 0, "patch": 0 },
+  "tokens": [
+    {
+      "chainId": 56,
+      "address": "0x275beFd739085f71f9F9625EeA69Bae23D4Ce7E4",
+      "symbol": "H21",
+      "name": "HOPE21",
+      "decimals": 18,
+      "logoURI": "https://i.postimg.cc/q7tKBmPr/c5e0387c-03c2-47bd-b632-59cb8075e176.png"
+    }
+  ]
+}
